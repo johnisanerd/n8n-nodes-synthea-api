@@ -1,6 +1,6 @@
 {
 	"name": "n8n-nodes-synthea-api",
-	"version": "0.1.0",
+	"version": "0.1.1",
 	"description": "Generate synthetic patient healthcare records as FHIR bundles with Synthea. Apify-backed n8n community node, pay-per-result, and usable as an AI agent tool.",
 	"keywords": [
 		"n8n-community-node-package",
